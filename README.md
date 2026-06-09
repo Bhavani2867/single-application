@@ -1,0 +1,2 @@
+# single-application
+my info
